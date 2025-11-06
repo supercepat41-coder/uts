@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSmart - Platform Belajar Online</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/a2e0e6f03c.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">EduSmart</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#program">Program</a></li>
+        <li><a href="#testimoni">Testimoni</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+    <button id="menu-toggle"><i class="fas fa-bars"></i></button>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Belajar Mudah Kapan Saja, di OLD TRAFFORD</h1>
+      <p>Tingkatkan kemampuanmu bersama EduSmart — platform belajar online terbaik dengan mentor profesional dan materi interaktif.</p>
+      <button class="cta-btn" onclick="scrollToSection('program')">Mulai Belajar Sekarang</button>
+    </div>
+    <img src="wp2884287.jpg" alt="Belajar Online" />
+  </section>
+
+  <!-- PROGRAM SECTION -->
+  <section id="program" class="program">
+    <h2>Program Unggulan</h2>
+    <div class="program-container">
+      <div class="card">
+        <i class="fas fa-laptop-code fa-3x"></i>
+        <h3>Kelas Pemrograman</h3>
+        <p>Belajar HTML, CSS, dan JavaScript dari dasar hingga mahir.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-language fa-3x"></i>
+        <h3>Kelas Bahasa</h3>
+        <p>Asah kemampuan bahasa asingmu dengan mentor berpengalaman.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-lightbulb fa-3x"></i>
+        <h3>Kelas Kreatif</h3>
+        <p>Pelajari desain grafis, editing video, dan kreativitas digital.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section id="testimoni" class="testimoni">
+    <h2>Apa Kata Mereka</h2>
+    <div class="testimoni-container">
+      <div class="testimoni-card">
+        <p>“Belajar di EduSmart sangat menyenangkan! Materinya mudah dipahami dan mentornya ramah.”</p>
+        <h4>— Rina, Mahasiswa</h4>
+      </div>
+      <div class="testimoni-card">
+        <p>“Platform ini membantu saya meningkatkan skill programming dengan cepat.”</p>
+        <h4>— Dimas, Freelance Developer</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak" class="kontak">
+    <h2>Hubungi Kami</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Nama" required />
+      <input type="email" placeholder="Email" required />
+      <textarea placeholder="Pesan" required></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 EduSmart. Semua hak cipta dilindungi.</p>
+  </footer>
+</body>
+</html>
